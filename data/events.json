@@ -21,7 +21,7 @@
         "fetched_at": "2026-11-24T20:01:02.661Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "signal": {
@@ -34,7 +34,7 @@
           "family": "denverconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -61,7 +61,7 @@
         "fetched_at": "2026-11-17T19:37:50.910Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.65,
     "status": "active",
     "signal": {
@@ -74,7 +74,47 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fall-meeting-naic-national-2026-nashville",
+    "name": "NAIC 2027 Fall National Meeting",
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-16",
+    "dates_confirmed": false,
+    "city": "Nashville",
+    "state": "Tennessee",
+    "venue": "Music City Center",
+    "organizer": "",
+    "topics": [
+      "Other"
+    ],
+    "est_attendance": 2000,
+    "official_url": "https://www.nashvillemusiccitycenter.com/calendar",
+    "sources": [
+      {
+        "url": "https://www.nashvillemusiccitycenter.com/calendar",
+        "type": "html",
+        "fetched_at": "2026-12-16T04:12:25.074Z"
+      }
+    ],
+    "last_verified": "2026-12-16",
+    "confidence": 0.5,
+    "status": "active",
+    "signal": {
+      "points": 2,
+      "bars": 2,
+      "flags": [],
+      "evidence": [
+        {
+          "label": "Venue calendar (nashvillemusiccitycenter.com)",
+          "family": "nashvillemusiccitycenter.com",
+          "kind": "venue-calendar",
+          "points": 2,
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -101,7 +141,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -115,7 +155,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -142,7 +182,7 @@
         "fetched_at": "2026-11-17T19:37:17.643Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "kind": "conference",
@@ -183,7 +223,7 @@
         "fetched_at": "2026-11-17T19:37:17.643Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.65,
     "status": "active",
     "kind": "conference",
@@ -197,7 +237,7 @@
           "family": "icclos.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -224,7 +264,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -237,7 +277,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -264,7 +304,7 @@
         "fetched_at": "2026-11-16T16:41:28.252Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "fan_con",
@@ -278,7 +318,7 @@
           "family": "universe.com",
           "kind": "ticketing",
           "points": 3,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -336,21 +376,21 @@
           "family": "laconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Ticketing listing (universe.com)",
           "family": "universe.com",
           "kind": "ticketing",
           "points": 3,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Ticketing listing (ticketmaster)",
           "family": "ticketmaster",
           "kind": "ticketing",
           "points": 3,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -377,7 +417,7 @@
         "fetched_at": "2026-11-25T19:03:37.672Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.65,
     "status": "active",
     "signal": {
@@ -390,7 +430,7 @@
           "family": "bairdcenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -417,7 +457,7 @@
         "fetched_at": "2026-11-17T19:37:17.643Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "signal": {
@@ -430,7 +470,7 @@
           "family": "icclos.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -457,7 +497,7 @@
         "fetched_at": "2026-12-15T06:13:42.811Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "signal": {
@@ -470,7 +510,7 @@
           "family": "oregoncc.org",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -537,7 +577,7 @@
         "fetched_at": "2026-11-17T19:37:50.910Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.65,
     "status": "active",
     "kind": "trade_show",
@@ -551,7 +591,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -600,14 +640,14 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Venue calendar (occc.net)",
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -634,7 +674,7 @@
         "fetched_at": "2026-11-19T18:02:49.176Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "signal": {
@@ -647,7 +687,7 @@
           "family": "denverconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -674,7 +714,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -688,7 +728,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -763,7 +803,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -777,7 +817,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -809,7 +849,7 @@
         "fetched_at": "2026-11-16T02:41:18.867Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "kind": "trade_show",
@@ -823,14 +863,14 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Venue calendar (laconventioncenter.com)",
           "family": "laconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -857,7 +897,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -871,7 +911,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -903,7 +943,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.65,
     "status": "active",
     "kind": "expo",
@@ -917,14 +957,14 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Venue calendar (occc.net)",
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -952,7 +992,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "convention",
@@ -966,7 +1006,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -993,7 +1033,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -1007,7 +1047,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -1034,7 +1074,7 @@
         "fetched_at": "2026-11-17T19:37:17.643Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "kind": "trade_show",
@@ -1048,7 +1088,7 @@
           "family": "icclos.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -1075,7 +1115,7 @@
         "fetched_at": "2026-12-03T11:01:58.579Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -1088,7 +1128,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -1115,7 +1155,7 @@
         "fetched_at": "2026-12-02T08:44:54.553Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "signal": {
@@ -1128,7 +1168,7 @@
           "family": "denverconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -1155,7 +1195,7 @@
         "fetched_at": "2026-12-02T06:38:25.727Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "kind": "trade_show",
@@ -1169,7 +1209,7 @@
           "family": "denverconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -1196,7 +1236,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "convention",
@@ -1210,7 +1250,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -1237,7 +1277,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -1251,7 +1291,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -1278,7 +1318,7 @@
         "fetched_at": "2026-11-16T02:41:18.867Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "kind": "convention",
@@ -1292,7 +1332,7 @@
           "family": "laconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -1319,7 +1359,7 @@
         "fetched_at": "2026-11-17T19:37:59.811Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "kind": "convention",
@@ -1333,7 +1373,7 @@
           "family": "charlottemeetings.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -1387,7 +1427,7 @@
   },
   {
     "id": "build-landscape-remodel-2027-portland",
-    "name": "Build, Remodel & Landscape Show 2027",
+    "name": "Build, Remodel & Landscape Show",
     "start_date": "2027-01-08",
     "end_date": "2027-01-10",
     "dates_confirmed": true,
@@ -1399,7 +1439,7 @@
       "Other"
     ],
     "est_attendance": null,
-    "official_url": "https://www.oregoncc.org/attend/events/2027/01/build-remodel-landscape-show-2027",
+    "official_url": "https://www.oregoncc.org/attend/events/2027/01/build-remodel-landscape-show",
     "sources": [
       {
         "url": "https://www.oregoncc.org/en/events",
@@ -1407,7 +1447,7 @@
         "fetched_at": "2026-11-23T20:57:37.790Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "kind": "trade_show",
@@ -1448,7 +1488,7 @@
         "fetched_at": "2026-11-30T22:04:05.574Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "signal": {
@@ -1461,14 +1501,14 @@
           "family": "raleighconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (atlanticunionbankconventioncenter.com)",
           "family": "atlanticunionbankconventioncenter.com",
           "kind": "official-site",
           "points": 3,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -1495,7 +1535,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -1509,7 +1549,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -1537,7 +1577,7 @@
         "fetched_at": "2026-11-16T02:41:27.693Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "signal": {
@@ -1550,14 +1590,14 @@
           "family": "dallasconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (ttha.com)",
           "family": "ttha.com",
           "kind": "official-site",
           "points": 3,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -1584,7 +1624,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -1598,7 +1638,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -1625,7 +1665,7 @@
         "fetched_at": "2026-12-03T11:04:07.108Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "signal": {
@@ -1665,7 +1705,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -1678,7 +1718,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -1706,7 +1746,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -1720,7 +1760,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -1747,7 +1787,7 @@
         "fetched_at": "2026-11-16T02:41:18.867Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "kind": "expo",
@@ -1761,7 +1801,7 @@
           "family": "laconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -1833,7 +1873,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -1847,7 +1887,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -1928,7 +1968,7 @@
         "fetched_at": "2026-11-17T22:20:19.872Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "kind": "conference",
@@ -1942,7 +1982,7 @@
           "family": "jpmorgan.com",
           "kind": "official-site",
           "points": 3,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -1969,7 +2009,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -1982,7 +2022,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -2009,7 +2049,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -2022,7 +2062,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -2049,7 +2089,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -2062,7 +2102,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -2089,7 +2129,7 @@
         "fetched_at": "2026-11-30T22:04:05.574Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "signal": {
@@ -2102,14 +2142,14 @@
           "family": "raleighconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (atlanticunionbankconventioncenter.com)",
           "family": "atlanticunionbankconventioncenter.com",
           "kind": "official-site",
           "points": 3,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -2141,7 +2181,7 @@
         "fetched_at": "2026-11-17T19:37:27.237Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.65,
     "status": "active",
     "kind": "trade_show",
@@ -2155,14 +2195,14 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Venue calendar (huntingtonplacedetroit.com)",
           "family": "huntingtonplacedetroit.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -2238,7 +2278,7 @@
         "fetched_at": "2026-12-05T17:50:33.084Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.9,
     "status": "active",
     "kind": "expo",
@@ -2279,7 +2319,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -2293,7 +2333,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -2415,7 +2455,7 @@
         "fetched_at": "2026-12-09T23:58:43.277Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -2428,7 +2468,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -2469,7 +2509,7 @@
           "family": "paconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -2510,7 +2550,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -2537,7 +2577,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -2550,7 +2590,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -2577,7 +2617,7 @@
         "fetched_at": "2026-11-16T01:52:51.382Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -2590,7 +2630,7 @@
           "family": "moscone.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -2631,7 +2671,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -2671,7 +2711,7 @@
           "family": "raleighconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (atlanticunionbankconventioncenter.com)",
@@ -2763,7 +2803,7 @@
           "family": "oregoncc.org",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -2804,7 +2844,7 @@
           "family": "raleighconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (atlanticunionbankconventioncenter.com)",
@@ -2851,7 +2891,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -2878,7 +2918,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -2892,7 +2932,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -2933,7 +2973,7 @@
           "family": "raleighconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (atlanticunionbankconventioncenter.com)",
@@ -3039,7 +3079,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (shotshow.org)",
@@ -3107,7 +3147,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -3223,7 +3263,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -3237,7 +3277,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -3278,7 +3318,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (convention.safariclub.org)",
@@ -3326,7 +3366,7 @@
           "family": "bairdcenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -3366,7 +3406,7 @@
           "family": "icclos.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -3393,7 +3433,7 @@
         "fetched_at": "2026-11-16T01:52:53.391Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -3407,7 +3447,7 @@
           "family": "moscone.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -3434,7 +3474,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -3448,7 +3488,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -3488,7 +3528,7 @@
           "family": "denverconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -3529,7 +3569,7 @@
           "family": "raleighconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (atlanticunionbankconventioncenter.com)",
@@ -3563,7 +3603,7 @@
         "fetched_at": "2026-12-13T00:57:15.109Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -3576,7 +3616,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -3616,7 +3656,7 @@
           "family": "oregoncc.org",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -3643,7 +3683,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -3659,7 +3699,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -3699,7 +3739,7 @@
           "family": "icclos.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -3788,7 +3828,7 @@
           "family": "laconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -3829,7 +3869,7 @@
           "family": "oregoncc.org",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -3856,7 +3896,7 @@
         "fetched_at": "2026-12-09T23:58:15.950Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -3870,7 +3910,7 @@
           "family": "clevelandconventions.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -3911,7 +3951,7 @@
           "family": "oregoncc.org",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -3951,7 +3991,7 @@
           "family": "raleighconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (atlanticunionbankconventioncenter.com)",
@@ -3985,7 +4025,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -3999,7 +4039,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -4071,7 +4111,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -4084,7 +4124,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -4111,7 +4151,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -4124,7 +4164,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -4197,7 +4237,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -4211,7 +4251,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -4238,7 +4278,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -4252,7 +4292,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -4306,7 +4346,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (namm.org)",
@@ -4353,7 +4393,7 @@
           "family": "icclos.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -4380,7 +4420,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -4394,7 +4434,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -4434,7 +4474,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -4461,7 +4501,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -4474,7 +4514,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -4515,7 +4555,7 @@
           "family": "dallasconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (txsha.org)",
@@ -4549,7 +4589,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -4563,7 +4603,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -4604,7 +4644,7 @@
           "family": "dallasconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (franchiseshowinfo.com)",
@@ -4652,7 +4692,7 @@
           "family": "paconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -4692,7 +4732,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -4719,7 +4759,7 @@
         "fetched_at": "2026-11-16T01:52:55.387Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -4732,7 +4772,7 @@
           "family": "moscone.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -4772,7 +4812,7 @@
           "family": "raleighconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (atlanticunionbankconventioncenter.com)",
@@ -4854,7 +4894,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -4867,7 +4907,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -4907,7 +4947,7 @@
           "family": "charlottemeetings.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -4934,7 +4974,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -4947,7 +4987,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -4974,7 +5014,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "convention",
@@ -4988,7 +5028,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -5117,7 +5157,7 @@
           "family": "dallasconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (tbmgroup.eu)",
@@ -5151,7 +5191,7 @@
         "fetched_at": "2026-11-17T19:37:33.757Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -5165,7 +5205,7 @@
           "family": "clevelandconventions.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -5329,7 +5369,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -5343,7 +5383,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -5371,7 +5411,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -5384,7 +5424,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -5429,7 +5469,7 @@
           "family": "confs.tech",
           "kind": "directory",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (compute.daytona.io)",
@@ -5463,7 +5503,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -5477,7 +5517,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -5517,7 +5557,7 @@
           "family": "paconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -5557,7 +5597,7 @@
           "family": "confs.tech",
           "kind": "directory",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (halfstackconf.com)",
@@ -5653,7 +5693,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -5693,7 +5733,7 @@
           "family": "paconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -5720,7 +5760,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -5734,7 +5774,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -5761,7 +5801,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -5775,7 +5815,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -5802,7 +5842,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -5815,7 +5855,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -5842,7 +5882,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -5855,7 +5895,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -5895,7 +5935,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -5935,7 +5975,7 @@
           "family": "raleighconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (atlanticunionbankconventioncenter.com)",
@@ -5970,7 +6010,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -5984,7 +6024,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -6024,7 +6064,7 @@
           "family": "confs.tech",
           "kind": "directory",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (developerweek.com)",
@@ -6058,7 +6098,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -6071,7 +6111,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -6099,7 +6139,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -6113,7 +6153,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -6153,7 +6193,7 @@
           "family": "confs.tech",
           "kind": "directory",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (productworld.co)",
@@ -6187,7 +6227,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -6201,7 +6241,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -6228,7 +6268,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -6241,7 +6281,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -6269,7 +6309,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -6282,7 +6322,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -6355,7 +6395,7 @@
         "fetched_at": "2026-11-16T01:52:57.396Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -6369,7 +6409,7 @@
           "family": "moscone.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -6453,7 +6493,7 @@
           "family": "paconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -6480,7 +6520,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -6494,7 +6534,55 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
+        }
+      ]
+    }
+  },
+  {
+    "id": "leadership-nc-ymca-youth-2027-raleigh",
+    "name": "YMCA NC Youth Leadership Conference",
+    "start_date": "2027-02-11",
+    "end_date": "2027-02-14",
+    "dates_confirmed": true,
+    "city": "Raleigh",
+    "state": "North Carolina",
+    "venue": "Raleigh Convention Center",
+    "organizer": "",
+    "topics": [
+      "Other"
+    ],
+    "est_attendance": null,
+    "official_url": "https://www.atlanticunionbankconventioncenter.com/events/detail/ymca-nc-youth-leadership-conference-2",
+    "sources": [
+      {
+        "url": "https://www.raleighconvention.com/events",
+        "type": "html",
+        "fetched_at": "2026-12-16T04:12:06.525Z"
+      }
+    ],
+    "last_verified": "2026-12-16",
+    "confidence": 0.9,
+    "status": "active",
+    "kind": "conference",
+    "signal": {
+      "points": 5,
+      "bars": 3,
+      "flags": [],
+      "evidence": [
+        {
+          "label": "Venue calendar (raleighconvention.com)",
+          "family": "raleighconvention.com",
+          "kind": "venue-calendar",
+          "points": 2,
+          "seenAt": "2026-12-16"
+        },
+        {
+          "label": "Confirmed on the official site (atlanticunionbankconventioncenter.com)",
+          "family": "atlanticunionbankconventioncenter.com",
+          "kind": "official-site",
+          "points": 3,
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -6521,7 +6609,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -6535,7 +6623,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -6576,7 +6664,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -6608,7 +6696,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -6629,7 +6717,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -6656,7 +6744,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -6670,7 +6758,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -6697,7 +6785,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -6710,7 +6798,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -6785,7 +6873,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -6799,7 +6887,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -6866,7 +6954,7 @@
         "fetched_at": "2026-12-13T00:56:25.883Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.3,
     "status": "active",
     "kind": "trade_show",
@@ -6882,7 +6970,7 @@
           "family": "ticketmaster",
           "kind": "ticketing",
           "points": 3,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -6958,7 +7046,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -6972,7 +7060,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -6999,7 +7087,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -7013,7 +7101,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -7053,7 +7141,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -7128,7 +7216,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -7141,7 +7229,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -7215,7 +7303,7 @@
         "fetched_at": "2026-11-17T19:37:33.757Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -7229,7 +7317,7 @@
           "family": "clevelandconventions.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -7256,7 +7344,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -7270,7 +7358,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -7297,7 +7385,7 @@
         "fetched_at": "2026-11-16T01:52:59.402Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -7310,7 +7398,7 @@
           "family": "moscone.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -7337,7 +7425,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -7351,7 +7439,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -7391,7 +7479,7 @@
           "family": "paconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -7463,7 +7551,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -7476,7 +7564,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -7503,7 +7591,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -7516,7 +7604,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -7605,7 +7693,7 @@
           "family": "dallasconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (dallasbridalshow.com)",
@@ -7687,7 +7775,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -7700,7 +7788,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -7727,7 +7815,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -7741,7 +7829,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -7782,7 +7870,7 @@
           "family": "kyconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -7822,7 +7910,7 @@
           "family": "laconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -7849,7 +7937,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -7863,7 +7951,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -7938,7 +8026,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -7951,7 +8039,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -7991,7 +8079,7 @@
           "family": "dallasconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (dallasrvsupersale.com)",
@@ -8026,7 +8114,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -8039,7 +8127,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -8066,7 +8154,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -8079,7 +8167,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -8106,7 +8194,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -8119,7 +8207,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -8146,7 +8234,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -8159,7 +8247,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -8186,7 +8274,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -8200,7 +8288,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -8227,7 +8315,7 @@
         "fetched_at": "2026-12-02T06:38:32.516Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -8241,7 +8329,7 @@
           "family": "huntingtonplacedetroit.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -8308,7 +8396,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -8322,7 +8410,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -8349,7 +8437,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -8362,7 +8450,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -8389,7 +8477,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -8402,7 +8490,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -8442,7 +8530,7 @@
           "family": "laconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -8469,7 +8557,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -8482,7 +8570,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -8642,7 +8730,7 @@
         "fetched_at": "2026-11-16T01:53:01.405Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -8655,7 +8743,7 @@
           "family": "moscone.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -8743,7 +8831,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -8770,7 +8858,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -8783,7 +8871,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -8810,7 +8898,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -8823,7 +8911,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -8875,7 +8963,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -8903,7 +8991,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -8917,7 +9005,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -8944,7 +9032,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -8957,7 +9045,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -9076,7 +9164,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.65,
     "status": "active",
     "signal": {
@@ -9089,14 +9177,14 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Venue calendar (occc.net)",
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -9136,7 +9224,7 @@
           "family": "charlottemeetings.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -9209,7 +9297,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -9222,7 +9310,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (hpba.org)",
@@ -9256,7 +9344,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -9269,7 +9357,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -9357,7 +9445,7 @@
           "family": "dallasconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (travelshows.com)",
@@ -9452,7 +9540,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -9479,7 +9567,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -9493,7 +9581,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -9520,7 +9608,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -9533,7 +9621,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -9607,7 +9695,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -9621,7 +9709,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -9691,7 +9779,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -9705,7 +9793,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -9732,7 +9820,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -9745,7 +9833,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -9872,7 +9960,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.65,
     "status": "active",
     "kind": "trade_show",
@@ -9886,14 +9974,14 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Aggregator listing (expoassist.net)",
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -9920,7 +10008,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -9933,7 +10021,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -10007,7 +10095,7 @@
         "fetched_at": "2026-11-16T01:53:03.409Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -10020,7 +10108,7 @@
           "family": "moscone.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -10060,7 +10148,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -10087,7 +10175,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -10100,7 +10188,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -10174,7 +10262,7 @@
         "fetched_at": "2026-11-17T19:37:33.757Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "fan_con",
@@ -10188,7 +10276,7 @@
           "family": "clevelandconventions.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -10215,7 +10303,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -10229,7 +10317,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -10256,7 +10344,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -10269,7 +10357,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -10296,7 +10384,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -10310,7 +10398,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -10351,7 +10439,7 @@
           "family": "paconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -10392,7 +10480,7 @@
           "family": "laconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -10433,7 +10521,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -10460,7 +10548,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -10474,7 +10562,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -10590,7 +10678,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -10603,7 +10691,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -10688,7 +10776,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -10797,7 +10885,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -10890,7 +10978,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (globalpetexpo.org)",
@@ -10924,7 +11012,7 @@
         "fetched_at": "2026-11-17T19:37:33.757Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -10937,7 +11025,7 @@
           "family": "clevelandconventions.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -10978,7 +11066,7 @@
           "family": "dallasconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (dtxboatshow.com)",
@@ -11058,7 +11146,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -11071,7 +11159,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -11098,7 +11186,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -11112,7 +11200,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -11184,7 +11272,7 @@
         "fetched_at": "2026-11-16T01:53:05.409Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -11197,7 +11285,7 @@
           "family": "moscone.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -11237,7 +11325,7 @@
           "family": "charlottemeetings.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -11305,7 +11393,7 @@
         "fetched_at": "2026-11-30T22:00:23.086Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "fan_con",
@@ -11319,7 +11407,7 @@
           "family": "universe.com",
           "kind": "ticketing",
           "points": 3,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -11346,7 +11434,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -11359,7 +11447,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -11448,7 +11536,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -11523,7 +11611,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -11536,7 +11624,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -11563,7 +11651,7 @@
         "fetched_at": "2026-11-17T19:37:33.757Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -11577,7 +11665,7 @@
           "family": "clevelandconventions.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -11801,7 +11889,7 @@
           "family": "laconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -11828,7 +11916,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -11841,7 +11929,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -11868,7 +11956,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -11882,7 +11970,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -11909,7 +11997,7 @@
         "fetched_at": "2026-12-09T23:58:15.950Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -11922,7 +12010,7 @@
           "family": "clevelandconventions.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -12040,7 +12128,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -12054,7 +12142,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -12126,7 +12214,7 @@
         "fetched_at": "2026-11-22T16:58:40.451Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "convention",
@@ -12140,7 +12228,7 @@
           "family": "clevelandconventions.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -12229,7 +12317,7 @@
           "family": "confs.tech",
           "kind": "directory",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (socallinuxexpo.org)",
@@ -12276,7 +12364,7 @@
           "family": "laconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -12317,7 +12405,7 @@
           "family": "confs.tech",
           "kind": "directory",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (sunseccon.org)",
@@ -12409,7 +12497,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -12436,7 +12524,7 @@
         "fetched_at": "2026-11-17T18:10:55.336Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -12449,7 +12537,7 @@
           "family": "confs.tech",
           "kind": "directory",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (devopsdays.org)",
@@ -12483,7 +12571,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -12496,7 +12584,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -12524,7 +12612,7 @@
         "fetched_at": "2026-11-16T01:43:04.270Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -12538,7 +12626,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -12579,7 +12667,7 @@
           "family": "paconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -12606,7 +12694,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "convention",
@@ -12620,7 +12708,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -12660,7 +12748,7 @@
           "family": "paconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -12749,7 +12837,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (npga.org)",
@@ -12841,7 +12929,7 @@
           "family": "charlottemeetings.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -12892,7 +12980,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (himssconference.com)",
@@ -13015,7 +13103,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -13028,7 +13116,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (paretohealth.com)",
@@ -13062,7 +13150,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -13075,7 +13163,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -13102,7 +13190,7 @@
         "fetched_at": "2026-11-16T01:53:07.415Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -13116,7 +13204,7 @@
           "family": "moscone.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -13188,7 +13276,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -13201,7 +13289,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -13336,7 +13424,7 @@
           "family": "charlottemeetings.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -13376,7 +13464,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -13462,7 +13550,7 @@
           "family": "paconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -13718,7 +13806,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -13732,7 +13820,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -13759,7 +13847,7 @@
         "fetched_at": "2026-11-17T19:37:27.237Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -13772,7 +13860,7 @@
           "family": "huntingtonplacedetroit.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -13813,7 +13901,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (rema2027.org)",
@@ -13847,7 +13935,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -13861,7 +13949,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -13934,7 +14022,7 @@
         "fetched_at": "2026-11-16T01:53:09.420Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -13947,7 +14035,7 @@
           "family": "moscone.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -13974,7 +14062,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -13987,7 +14075,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -14072,7 +14160,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -14086,7 +14174,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -14113,7 +14201,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -14126,7 +14214,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -14198,7 +14286,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -14212,7 +14300,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -14299,7 +14387,7 @@
           "family": "laconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -14326,7 +14414,7 @@
         "fetched_at": "2026-12-09T23:58:43.277Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -14339,7 +14427,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -14366,7 +14454,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -14380,7 +14468,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -14421,7 +14509,7 @@
           "family": "bairdcenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -14477,14 +14565,14 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Aggregator listing (expoassist.net)",
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (promatshow.com)",
@@ -14518,7 +14606,7 @@
         "fetched_at": "2026-11-16T01:53:11.423Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -14531,7 +14619,7 @@
           "family": "moscone.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -14559,7 +14647,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -14573,7 +14661,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -14646,7 +14734,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -14659,7 +14747,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -14686,7 +14774,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -14700,7 +14788,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -14728,7 +14816,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -14742,7 +14830,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -14769,7 +14857,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -14783,7 +14871,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -14845,7 +14933,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -14872,7 +14960,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "fan_con",
@@ -14886,7 +14974,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -14913,7 +15001,7 @@
         "fetched_at": "2026-12-03T11:00:47.140Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "fan_con",
@@ -14927,7 +15015,7 @@
           "family": "universe.com",
           "kind": "ticketing",
           "points": 3,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -14968,7 +15056,7 @@
           "family": "paconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -15040,7 +15128,7 @@
         "fetched_at": "2026-11-16T01:53:13.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -15053,7 +15141,7 @@
           "family": "moscone.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -15080,7 +15168,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -15094,7 +15182,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -15134,7 +15222,7 @@
           "family": "laconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -15206,7 +15294,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -15220,7 +15308,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -15403,7 +15491,7 @@
           "family": "laconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -15443,7 +15531,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -15470,7 +15558,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -15483,7 +15571,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -15556,7 +15644,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -15570,7 +15658,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -15598,7 +15686,7 @@
         "fetched_at": "2026-11-16T01:52:10.410Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -15611,7 +15699,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -15826,7 +15914,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -15914,7 +16002,7 @@
           "family": "confs.tech",
           "kind": "directory",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (events.itrevolution.com)",
@@ -15948,7 +16036,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -15962,7 +16050,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -15989,7 +16077,7 @@
         "fetched_at": "2026-12-07T22:34:06.314Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -16003,7 +16091,7 @@
           "family": "huntingtonplacedetroit.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -16030,7 +16118,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -16044,7 +16132,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -16220,7 +16308,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -16234,7 +16322,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -16261,7 +16349,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -16274,7 +16362,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -16301,7 +16389,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -16314,7 +16402,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -16341,7 +16429,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -16354,7 +16442,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -16394,7 +16482,7 @@
           "family": "charlottemeetings.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -16421,7 +16509,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -16435,7 +16523,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -16462,7 +16550,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -16475,7 +16563,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -16503,7 +16591,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -16516,7 +16604,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -16557,7 +16645,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -16598,7 +16686,7 @@
           "family": "laconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -16625,7 +16713,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -16639,7 +16727,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -16666,7 +16754,7 @@
         "fetched_at": "2026-11-16T16:42:45.343Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -16680,7 +16768,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -16721,7 +16809,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -16813,7 +16901,7 @@
         "fetched_at": "2026-11-17T22:21:22.175Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.65,
     "status": "active",
     "signal": {
@@ -16853,7 +16941,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -16867,7 +16955,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -16987,7 +17075,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -17000,7 +17088,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -17027,7 +17115,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -17041,7 +17129,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -17068,7 +17156,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -17082,7 +17170,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -17122,7 +17210,7 @@
           "family": "laconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -17163,7 +17251,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -17200,7 +17288,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.65,
     "status": "active",
     "kind": "trade_show",
@@ -17221,14 +17309,14 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Aggregator listing (expoassist.net)",
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -17301,7 +17389,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -17315,7 +17403,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -17388,7 +17476,7 @@
         "fetched_at": "2026-11-16T16:42:45.343Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -17402,7 +17490,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -17542,14 +17630,14 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Venue calendar (occc.net)",
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -17709,14 +17797,14 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Venue calendar (charlottemeetings.com)",
           "family": "charlottemeetings.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -17743,7 +17831,7 @@
         "fetched_at": "2026-11-27T18:43:52.636Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -17757,7 +17845,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -17798,7 +17886,7 @@
           "family": "laconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -17838,7 +17926,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -17965,7 +18053,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -17992,7 +18080,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -18006,7 +18094,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -18033,7 +18121,7 @@
         "fetched_at": "2026-12-04T17:45:28.551Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -18046,7 +18134,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -18121,7 +18209,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -18134,7 +18222,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -18209,7 +18297,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -18223,7 +18311,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -18264,7 +18352,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -18338,7 +18426,7 @@
         "fetched_at": "2026-12-11T02:23:37.466Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -18351,7 +18439,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -18378,7 +18466,7 @@
         "fetched_at": "2026-12-03T11:01:58.579Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -18391,7 +18479,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -18432,7 +18520,7 @@
           "family": "paconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -18505,7 +18593,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -18519,7 +18607,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -18637,7 +18725,7 @@
         "fetched_at": "2026-12-09T23:56:30.472Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -18650,7 +18738,7 @@
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -18740,7 +18828,7 @@
           "family": "bairdcenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -18767,7 +18855,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "fan_con",
@@ -18781,7 +18869,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -18822,7 +18910,7 @@
           "family": "charlottemeetings.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -18917,14 +19005,14 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Venue calendar (occc.net)",
           "family": "occc.net",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -18965,7 +19053,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -19051,7 +19139,7 @@
           "family": "laconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -19091,7 +19179,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -19164,7 +19252,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -19178,7 +19266,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -19218,7 +19306,7 @@
           "family": "confs.tech",
           "kind": "directory",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (datacentrecongress.com)",
@@ -19265,7 +19353,7 @@
           "family": "confs.tech",
           "kind": "directory",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (techexevent.com)",
@@ -19299,7 +19387,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -19313,7 +19401,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -19340,7 +19428,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -19353,7 +19441,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -19438,7 +19526,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -19551,7 +19639,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -19565,7 +19653,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -19592,7 +19680,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -19606,7 +19694,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -19633,7 +19721,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -19646,7 +19734,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -19678,7 +19766,7 @@
         "fetched_at": "2026-11-30T22:00:40.092Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.3,
     "status": "active",
     "kind": "fan_con",
@@ -19694,7 +19782,7 @@
           "family": "universe.com",
           "kind": "ticketing",
           "points": 3,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -19778,7 +19866,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -19792,7 +19880,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -19832,7 +19920,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -19859,7 +19947,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -19873,7 +19961,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -19995,7 +20083,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -20008,7 +20096,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -20080,7 +20168,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -20094,7 +20182,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -20145,7 +20233,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (ift.org)",
@@ -20192,7 +20280,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -20327,7 +20415,7 @@
           "family": "kyconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -20403,7 +20491,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -20417,7 +20505,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -20444,7 +20532,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -20458,7 +20546,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -20499,7 +20587,7 @@
           "family": "paconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -20540,7 +20628,7 @@
           "family": "laconventioncenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -20616,7 +20704,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -20630,7 +20718,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -20671,7 +20759,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -20745,7 +20833,7 @@
         "fetched_at": "2026-11-30T22:00:34.031Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "fan_con",
@@ -20759,7 +20847,7 @@
           "family": "universe.com",
           "kind": "ticketing",
           "points": 3,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -20834,7 +20922,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -20848,7 +20936,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -20881,7 +20969,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.65,
     "status": "active",
     "signal": {
@@ -20894,14 +20982,14 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Aggregator listing (expoassist.net)",
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -20975,7 +21063,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -20989,7 +21077,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -21016,7 +21104,7 @@
         "fetched_at": "2026-11-16T01:53:15.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -21029,7 +21117,7 @@
           "family": "moscone.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -21057,7 +21145,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -21071,7 +21159,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -21159,7 +21247,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -21234,7 +21322,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -21247,7 +21335,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -21411,7 +21499,7 @@
           "family": "charlottemeetings.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -21452,7 +21540,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -21479,7 +21567,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -21492,7 +21580,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -21519,7 +21607,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "convention",
@@ -21533,7 +21621,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -21560,7 +21648,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -21574,7 +21662,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -21601,7 +21689,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -21615,7 +21703,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -21656,7 +21744,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -21696,7 +21784,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (viticusgroup.org)",
@@ -21791,7 +21879,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -21818,7 +21906,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -21832,7 +21920,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -21919,7 +22007,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -21951,7 +22039,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -21981,7 +22069,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -22008,7 +22096,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -22022,7 +22110,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -22049,7 +22137,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -22062,7 +22150,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -22089,7 +22177,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -22103,7 +22191,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -22130,7 +22218,7 @@
         "fetched_at": "2026-11-17T19:57:19.428Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -22143,7 +22231,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -22277,7 +22365,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -22352,7 +22440,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -22366,7 +22454,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -22393,7 +22481,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -22407,7 +22495,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -22434,7 +22522,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -22447,7 +22535,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -22487,7 +22575,7 @@
           "family": "kyconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -22514,7 +22602,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -22528,7 +22616,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -22627,7 +22715,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Directory listing (fabtechexpo.com)",
@@ -22722,7 +22810,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -22749,7 +22837,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -22763,7 +22851,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -22880,7 +22968,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -22894,7 +22982,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -22922,7 +23010,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -22935,7 +23023,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -22962,7 +23050,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -22976,7 +23064,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -23003,7 +23091,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -23016,7 +23104,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -23056,7 +23144,7 @@
           "family": "visitsandiego.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -23129,7 +23217,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -23143,7 +23231,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -23170,7 +23258,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -23183,7 +23271,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -23210,7 +23298,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -23224,7 +23312,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -23251,7 +23339,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -23264,7 +23352,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -23291,7 +23379,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -23305,7 +23393,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -23376,7 +23464,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Directory listing (packexpolasvegas.com)",
@@ -23665,7 +23753,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Confirmed on the official site (fall.shoptalk.com)",
@@ -23699,7 +23787,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -23713,7 +23801,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -23740,7 +23828,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -23754,7 +23842,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -23781,7 +23869,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "fan_con",
@@ -23795,7 +23883,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -23914,7 +24002,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -23928,7 +24016,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -24145,7 +24233,7 @@
         "fetched_at": "2026-11-29T17:31:24.927Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -24159,7 +24247,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -24233,7 +24321,7 @@
         "fetched_at": "2026-12-02T06:39:11.583Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "convention",
@@ -24247,7 +24335,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -24275,7 +24363,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -24288,7 +24376,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -24412,7 +24500,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -24426,7 +24514,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -24599,7 +24687,7 @@
         "fetched_at": "2026-12-04T17:47:45.765Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -24612,7 +24700,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -24686,7 +24774,7 @@
         "fetched_at": "2026-12-05T17:50:46.204Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -24699,7 +24787,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -24726,7 +24814,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -24740,7 +24828,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -24767,7 +24855,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -24780,7 +24868,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -24820,7 +24908,7 @@
           "family": "paconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -24988,7 +25076,7 @@
         "fetched_at": "2026-12-08T21:12:05.362Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "trade_show",
@@ -25002,7 +25090,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -25029,7 +25117,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "expo",
@@ -25043,7 +25131,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -25071,7 +25159,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -25084,7 +25172,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -25111,7 +25199,7 @@
         "fetched_at": "2026-12-12T02:15:36.521Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -25124,7 +25212,7 @@
           "family": "nashvillemusiccitycenter.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -25157,7 +25245,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.65,
     "status": "active",
     "signal": {
@@ -25170,14 +25258,14 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         },
         {
           "label": "Aggregator listing (expoassist.net)",
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -25204,7 +25292,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -25217,7 +25305,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -25290,7 +25378,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -25303,7 +25391,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -25331,7 +25419,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -25344,7 +25432,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -25417,7 +25505,7 @@
         "fetched_at": "2026-11-16T01:43:04.271Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "signal": {
@@ -25430,7 +25518,7 @@
           "family": "expoassist.net",
           "kind": "aggregator",
           "points": 1,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -25457,7 +25545,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "convention",
@@ -25471,7 +25559,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -25498,7 +25586,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -25512,7 +25600,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -25552,7 +25640,7 @@
           "family": "paconvention.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
@@ -25579,7 +25667,7 @@
         "fetched_at": "2026-11-16T01:42:32.469Z"
       }
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-16",
     "confidence": 0.5,
     "status": "active",
     "kind": "conference",
@@ -25593,7 +25681,7 @@
           "family": "mccormickplace.com",
           "kind": "venue-calendar",
           "points": 2,
-          "seenAt": "2026-12-15"
+          "seenAt": "2026-12-16"
         }
       ]
     }
